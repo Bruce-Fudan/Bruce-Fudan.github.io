@@ -1,4 +1,4 @@
-#<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -14,6 +14,16 @@
       --muted: #8a8a8e;
       --border: rgba(0, 0, 0, .07);
       --radius: 16px;
+
+      /* 仅名称与理念标题使用的书卷衬线 */
+      --font-serif: "Cambria", "Caladea", ui-serif, "Iowan Old Style", "Palatino Linotype", Palatino,
+        "Book Antiqua", Georgia, "Times New Roman",
+        "Songti SC", "STSong", "SimSun", "Noto Serif CJK SC", "Source Han Serif SC", "Noto Serif SC",
+        "AR PL UMing CN", serif;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB",
+        "Microsoft YaHei", Roboto, Helvetica, Arial, sans-serif;
+      --font-mono: ui-monospace, "SF Mono", "SFMono-Regular", "Cascadia Mono", "Segoe UI Mono",
+        Menlo, Consolas, "Liberation Mono", "DejaVu Sans Mono", monospace;
 
       /* --- 浅色模式主题色 --- */
       --c-edu: #16a34a;     /* 绿 */
@@ -99,13 +109,15 @@
       margin: 0;
       background: var(--bg);
       color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
-        "Hiragino Sans GB", "Microsoft YaHei", Roboto, Helvetica, Arial, sans-serif;
+      font-family: var(--font-sans);
       font-size: 16px;
       line-height: 1.7;
       -webkit-font-smoothing: antialiased;
       -moz-osx-font-smoothing: grayscale;
     }
+
+    /* 英文版试用等宽（名称与理念标题仍为衬线） */
+    html[lang="en"] body { font-family: var(--font-mono); }
 
     .wrap {
       position: relative;
@@ -141,6 +153,7 @@
 
     .profile-text h1 {
       margin: 0 0 4px;
+      font-family: var(--font-serif);
       font-size: clamp(24px, 2.8vw, 30px);
       font-weight: 700;
       letter-spacing: -.02em;
@@ -450,8 +463,7 @@
 
     .creed-lead {
       margin: 0 0 10px;
-      font-family: ui-serif, Georgia, "Times New Roman", "Songti SC",
-        "Noto Serif CJK SC", serif;
+      font-family: var(--font-serif);
       font-size: clamp(24px, 2.5vw, 31px);
       font-weight: 700;
       line-height: 1.2;
@@ -462,8 +474,6 @@
 
     .creed-body {
       margin: 0;
-      font-family: ui-serif, Georgia, "Times New Roman", "Songti SC",
-        "Noto Serif CJK SC", serif;
       font-size: clamp(15.5px, 1.55vw, 18px);
       line-height: 1.6;
       color: var(--text);
@@ -593,8 +603,8 @@
           <h2>Philosophy</h2>
           <div class="creed">
             <div class="creed-main">
-              <p class="creed-lead">Free software, free thought, a free society.</p>
-              <p class="creed-body">Most of what I know came from open communities and shared resources.<br>Everything I work toward is a free, equal, democratic world, without oppression or exploitation.</p>
+              <p class="creed-lead"><span class="nw">Free software</span>, <span class="nw">free thought</span>, <span class="nw">a free society</span>.</p>
+              <p class="creed-body">Most of what I know came from open communities and shared resources.<br>My goal is to help bring about a free, equal, and democratic world.</p>
             </div>
             <ul class="creed-points">
               <li>
@@ -803,7 +813,7 @@
   "affil": "复旦大学物理学系 · 本科一年级",
   "h2-phi": "理念",
   "creed-lead": "<span class=\"nw\">自由软件</span>、<span class=\"nw\">自由思想</span>、<span class=\"nw\">自由社会</span>。",
-  "creed-body": "我的知识和技能很大程度上来自这些自由的社区和资源；<br>我的一切努力，是为了实现一个自由、平等、民主、没有压迫和剥削的世界。",
+  "creed-body": "我的知识和技能很大程度上来自这些自由的社区和资源；<br>我努力的目标，是帮助实现一个自由、平等、民主的世界。",
   "phi-1-k": "自由软件",
   "phi-1-v": "我依赖和创造的工具与知识，保持开放、可检视、可共享。",
   "phi-2-k": "自由思想",
