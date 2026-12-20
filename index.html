@@ -725,6 +725,10 @@
               <span class="k">2026.09–2027.03</span>
               <span class="v">Mechanics, Linear Algebra, Calculus, College English, <br class="wide-break">Introduction to Artificial Intelligence, Computer Applications</span>
             </li>
+            <li>
+              <span class="k">2027.03–2027.09</span>
+              <span class="v">Calculus, Probability Theory and Mathematical Statistics, Electromagnetism, Thermal Physics, <br class="wide-break">Introduction to Frontiers of Physics, College English</span>
+            </li>
           </ul>
         </section>
 
@@ -850,6 +854,7 @@
   "edu-2-v": "物理学博士学位",
   "h2-course": "课程",
   "course-v": "力学、线性代数、微积分、大学英语、<br class='wide-break'>人工智能导论、计算机应用",
+  "course-2-v": "微积分、概率论与数理统计、电磁学、热学、<br class='wide-break'>物理前沿导论、大学英语",
   "h2-act": "活动",
   "act-1-v": "复旦大学学生会融媒体中心·视觉摄影组",
   "act-2-v": "复旦大学摄影协会·人文摄影组",
@@ -899,7 +904,7 @@
       collect('.sec-edu .card .k', ['edu-1-k', 'edu-2-k']);
       collect('.sec-edu .card .v', ['edu-1-v', 'edu-2-v']);
       single('.sec-course h2', 'h2-course');
-      single('.sec-course .card-list .v', 'course-v');
+      collect('.sec-course .card-list .v', ['course-v', 'course-2-v']);
       single('.sec-act h2', 'h2-act');
       collect('.sec-act .card-list li .v', ['act-1-v', 'act-2-v', 'act-3-v']);
       single('.sec-skills h2', 'h2-skills');
