@@ -627,6 +627,19 @@
         <section class="sec-osc">
           <h2>Open Source Contributions</h2>
           <ul class="cards">
+            
+                        <li>
+              <a class="card" href="https://github.com/maniacx/Battery-Health-Charging/pull/221" target="_blank" rel="noopener">
+                <span class="name">Battery-Health-Charging · PR #221</span>
+                <span class="hint">Security hardening for the <code>batteryhealthchargingctl</code> helper: validate <code>CHECKINSTALLATION</code> arguments before <code>sed</code>, then execute the canonical validated tool path instead of the raw argument.</span>
+              </a>
+            </li>
+            <li>
+              <a class="card" href="https://github.com/saharshbaiju/tandem/issues/29" target="_blank" rel="noopener">
+                <span class="name">Tandem · Issue #29</span>
+                <span class="hint">On the GNOME 50 virtual-monitor backend, pointer-only motion produces no frames: with <code>cursor-mode=embedded</code> Mutter emits no damage for cursor moves, so the PipeWire stream stays frozen until other content redraws.</span>
+              </a>
+            </li>
             <li>
   <a class="card" href="https://github.com/lmstudio-ai/lmstudio-bug-tracker/issues/2720" target="_blank" rel="noopener">
     <span class="name">LM Studio · Issue #2720</span>
@@ -831,11 +844,13 @@
   "phi-3-k": "自由社会",
   "phi-3-v": "只有在一个自由、平等、民主的世界，一个没有专制独裁和压迫剥削的世界，一个人权得到充分尊重和保障的世界，每个公民才能充分发展与自我实现。",
   "h2-osc": "开源贡献",
-       "osc-0": "Linux CPU 后端默认采用 OpenMP 被动等待策略，使混合 CPU 上的 MoE 推理约慢 20%；提出使用 <code>GGML_OPENMP=OFF</code> 或 <code>OMP_WAIT_POLICY=ACTIVE</code>，吞吐可恢复到 Windows 水平。", 
-  "osc-1": "LM Link 显示“在线”，但连接设备数为 0；<code>lmlink-connector</code> 启动后始终无法初始化 <code>tsnet</code>（没有 socket、没有状态文件），而网络依赖实际可达。",
-  "osc-2": "在 Intel Panther Lake 与 <code>xe</code> 驱动上，从 s2idle 唤醒后 KMS page flip 会以 <code>EINVAL</code> 失败；已提交的输入法文本与隐藏候选窗，要等下一次成功重绘才会显示。",
-  "osc-3": "WebView 自动登录的凭据注入问题：密码中的反引号或 <code>${…}</code> 未转义就被插值，导致登录失败，并在复旦认证页上下文中带来脚本执行风险。",
-  "osc-4": "自动安装脚本的 Shell 解析缺陷：工具注册表里未转义的 <code>\\n</code> 与行尾空格，使 Gobuster 的 <code>git clone</code> 因非法 URL 失败。",
+         "osc-0": "<code>batteryhealthchargingctl</code> 辅助脚本的安全加固：在进入 <code>sed</code> 前校验 <code>CHECKINSTALLATION</code> 参数，并执行规范化的已校验工具路径，而非直接使用原始参数。",
+  "osc-1": "GNOME 50 虚拟显示器后端下，仅移动指针不会产生新帧：<code>cursor-mode=embedded</code> 时 Mutter 不会因光标移动产生 damage，PipeWire 流会冻结，直到其他内容重绘。",
+  "osc-2": "Linux CPU 后端默认采用 OpenMP 被动等待策略，使混合 CPU 上的 MoE 推理约慢 20%；提出使用 <code>GGML_OPENMP=OFF</code> 或 <code>OMP_WAIT_POLICY=ACTIVE</code>，吞吐可恢复到 Windows 水平。",
+  "osc-3": "LM Link 显示“在线”，但连接设备数为 0；<code>lmlink-connector</code> 启动后始终无法初始化 <code>tsnet</code>（没有 socket、没有状态文件），而网络依赖实际可达。",
+  "osc-4": "在 Intel Panther Lake 与 <code>xe</code> 驱动上，从 s2idle 唤醒后 KMS page flip 会以 <code>EINVAL</code> 失败；已提交的输入法文本与隐藏候选窗，要等下一次成功重绘才会显示。",
+  "osc-5": "WebView 自动登录的凭据注入问题：密码中的反引号或 <code>${…}</code> 未转义就被插值，导致登录失败，并在复旦认证页上下文中带来脚本执行风险。",
+  "osc-6": "自动安装脚本的 Shell 解析缺陷：工具注册表里未转义的 <code>\\n</code> 与行尾空格，使 Gobuster 的 <code>git clone</code> 因非法 URL 失败。",
   "h2-proj": "项目",
   "proj-1-name": "我的相册",
   "proj-1-hint": "精选摄影作品",
@@ -896,7 +911,7 @@
       collect('.creed-points .cp-k', ['phi-1-k', 'phi-2-k', 'phi-3-k']);
       collect('.creed-points .cp-v', ['phi-1-v', 'phi-2-v', 'phi-3-v']);
       single('.sec-osc h2', 'h2-osc');
-    collect('.sec-osc .card .hint', ['osc-0', 'osc-1', 'osc-2', 'osc-3', 'osc-4']);
+            collect('.sec-osc .card .hint', ['osc-0', 'osc-1', 'osc-2', 'osc-3', 'osc-4', 'osc-5', 'osc-6']);
       single('.sec-proj h2', 'h2-proj');
       collect('.sec-proj .card .name', ['proj-1-name', 'proj-2-name', 'proj-3-name', 'proj-4-name', 'proj-5-name']);
       collect('.sec-proj .card .hint', ['proj-1-hint', 'proj-2-hint', 'proj-3-hint', 'proj-4-hint', 'proj-5-hint']);
