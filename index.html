@@ -913,6 +913,12 @@
           <h2>Projects</h2>
           <ul class="cards">
             <li>
+              <a class="card" href="https://github.com/Bruce-Fudan/Qwen4_Benchmark_on_Intel_NPU_with_onw_app">
+                <span class="name">Qwen4 NF4 Benchmark</span>
+                <span class="hint">Independent Intel NPU evaluation of Qwen4-35B-A3B NF4 on onw</span>
+              </a>
+            </li>
+            <li>
               <a class="card" href="https://bruce-fudan.github.io/gallery/">
                 <span class="name">My Gallery</span>
                 <span class="hint">Selected photographs</span>
@@ -1091,16 +1097,18 @@
         "osc-5": "WebView 自动登录的凭据注入问题：密码中的反引号或 <code>${…}</code> 未转义就被插值，导致登录失败，并在复旦认证页上下文中带来脚本执行风险。",
         "osc-6": "自动安装脚本的 Shell 解析缺陷：工具注册表里未转义的 <code>\\n</code> 与行尾空格，使 Gobuster 的 <code>git clone</code> 因非法 URL 失败。",
         "h2-proj": "项目",
-        "proj-1-name": "我的相册",
-        "proj-1-hint": "精选摄影作品",
-        "proj-2-name": "线性代数笔记",
-        "proj-2-hint": "以几何直观为重点重新整理的课程笔记",
-        "proj-3-name": "AI 邮件助手",
-        "proj-3-hint": "本地 AI 邮件自动回复桌面应用，支持关键词触发与本地大模型",
-        "proj-4-name": "加密工具",
-        "proj-4-hint": "离线 AES-256-GCM 文件与文本加密",
-        "proj-5-name": "博饼",
-        "proj-5-hint": "传统的中秋博饼游戏",
+        "proj-1-name": "Qwen4 NF4 评测",
+        "proj-1-hint": "在 Intel NPU 上对 onw 版 Qwen4-35B-A3B NF4 的独立评测",
+        "proj-2-name": "我的相册",
+        "proj-2-hint": "精选摄影作品",
+        "proj-3-name": "线性代数笔记",
+        "proj-3-hint": "以几何直观为重点重新整理的课程笔记",
+        "proj-4-name": "AI 邮件助手",
+        "proj-4-hint": "本地 AI 邮件自动回复桌面应用，支持关键词触发与本地大模型",
+        "proj-5-name": "加密工具",
+        "proj-5-hint": "离线 AES-256-GCM 文件与文本加密",
+        "proj-6-name": "博饼",
+        "proj-6-hint": "传统的中秋博饼游戏",
         "h2-edu": "教育",
         "edu-1-k": "2026–2030",
         "edu-2-k": "规划中",
@@ -1152,8 +1160,8 @@
       single('.sec-osc h2', 'h2-osc');
       collect('.sec-osc .card .hint', ['osc-0', 'osc-1', 'osc-2', 'osc-3', 'osc-4', 'osc-5', 'osc-6']);
       single('.sec-proj h2', 'h2-proj');
-      collect('.sec-proj .card .name', ['proj-1-name', 'proj-2-name', 'proj-3-name', 'proj-4-name', 'proj-5-name']);
-      collect('.sec-proj .card .hint', ['proj-1-hint', 'proj-2-hint', 'proj-3-hint', 'proj-4-hint', 'proj-5-hint']);
+      collect('.sec-proj .card .name', ['proj-1-name', 'proj-2-name', 'proj-3-name', 'proj-4-name', 'proj-5-name', 'proj-6-name']);
+      collect('.sec-proj .card .hint', ['proj-1-hint', 'proj-2-hint', 'proj-3-hint', 'proj-4-hint', 'proj-5-hint', 'proj-6-hint']);
       single('.sec-edu h2', 'h2-edu');
       collect('.sec-edu .card .k', ['edu-1-k', 'edu-2-k']);
       collect('.sec-edu .card .v', ['edu-1-v', 'edu-2-v']);
