@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Bruce G.</title>
+  <title>Bruce's Homepage</title>
   <meta name="description"
     content="Bruce G. — undergraduate in physics and artificial intelligence at Fudan University.">
   <link rel="icon" type="image/png" href="1.png">
@@ -258,11 +258,6 @@
       text-wrap: wrap;
     }
 
-    html[lang="zh-CN"] .creed-body {
-      line-height: 1.8;
-    }
-
-    html[lang="zh-CN"] .cp-v,
     html[lang="zh-CN"] .card .v,
     html[lang="zh-CN"] .card-list .v {
       line-height: 1.7;
@@ -636,7 +631,7 @@
     }
 
     .creed-main {
-      margin: 0 0 24px;
+      margin: 0;
     }
 
     .nw {
@@ -654,56 +649,9 @@
       text-wrap: balance;
     }
 
-    .creed-body {
-      margin: 0;
-      font-size: clamp(15.5px, 1.55vw, 18px);
-      line-height: 1.6;
-      color: var(--text);
-      text-wrap: pretty;
+    .creed-lead:last-child {
+      margin-bottom: 0;
     }
-
-    .creed-points {
-      list-style: none;
-      margin: 0;
-      padding: 0;
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 18px 24px;
-    }
-
-    @media (min-width: 560px) {
-      .creed-points {
-        grid-template-columns: 1fr 1fr;
-      }
-
-      .creed-points>li:last-child {
-        grid-column: 1 / -1;
-      }
-    }
-
-    .creed-points li {
-      border-top: 1px solid var(--border);
-      padding-top: 12px;
-    }
-
-    .cp-k {
-      display: block;
-      font-size: 12px;
-      font-weight: 600;
-      letter-spacing: .08em;
-      text-transform: uppercase;
-      color: var(--c-phi);
-      margin-bottom: 4px;
-    }
-
-    .cp-v {
-      display: block;
-      font-size: 14px;
-      line-height: 1.55;
-      color: var(--muted);
-      text-wrap: pretty;
-    }
-
 
     /* ================= 页脚 ================= */
     footer {
@@ -771,10 +719,6 @@
         padding: 22px 20px;
       }
 
-      .creed-main {
-        margin-bottom: 18px;
-      }
-
       footer {
         margin-top: 48px;
       }
@@ -813,29 +757,10 @@
           <h2>Philosophy</h2>
           <div class="creed">
             <div class="creed-main">
+              <p class="creed-lead">Do no harm.</p>
               <p class="creed-lead"><span class="nw">Free software</span>, <span class="nw">free thought</span>, <span
                   class="nw">a free society</span>.</p>
-              <p class="creed-body">Most of what I know came from open communities and shared resources.<br>My goal is
-                to help bring about a free, equal, and democratic world.</p>
             </div>
-            <ul class="creed-points">
-              <li>
-                <span class="cp-k">Free software</span>
-                <span class="cp-v">The tools and knowledge I rely on — and build — stay open, inspectable, and
-                  shared.</span>
-              </li>
-              <li>
-                <span class="cp-k">Free thought</span>
-                <span class="cp-v">Question authority, including my own assumptions, and keep what I learn
-                  public.</span>
-              </li>
-              <li>
-                <span class="cp-k">Free society</span>
-                <span class="cp-v">Only in a free, equal, and democratic world — a world without autocracy, oppression,
-                  and exploitation, a world where human rights are fully respected and protected — can every citizen
-                  develop fully and achieve self-realization.</span>
-              </li>
-            </ul>
           </div>
         </section>
 
@@ -912,6 +837,12 @@
         <section class="sec-proj">
           <h2>Projects</h2>
           <ul class="cards">
+            <li>
+              <a class="card" href="https://github.com/Bruce-Fudan/Research_on_Emotions_in_Poetry">
+                <span class="name">Research on Emotions in Poetry</span>
+                <span class="hint">Sentiment analysis of 9,474 Chinese modern and translated poems with a fine-tuned RoBERTa ensemble</span>
+              </a>
+            </li>
             <li>
               <a class="card" href="https://github.com/Bruce-Fudan/Qwen4_Benchmark_on_Intel_NPU_with_onw_app">
                 <span class="name">Qwen4 NF4 Benchmark</span>
@@ -1080,14 +1011,8 @@
       var ZH = {
         "affil": "复旦大学物理学系 · 本科一年级",
         "h2-phi": "理念",
+        "creed-motto": "不作恶。",
         "creed-lead": "<span class=\"nw\">自由软件</span>、<span class=\"nw\">自由思想</span>、<span class=\"nw\">自由社会</span>。",
-        "creed-body": "我的知识和技能很大程度上来自这些自由的社区和资源；<br>我努力的目标，是帮助实现一个自由、平等、民主的世界。",
-        "phi-1-k": "自由软件",
-        "phi-1-v": "我依赖和创造的工具与知识，保持开放、可检视、可共享。",
-        "phi-2-k": "自由思想",
-        "phi-2-v": "质疑权威，包括我自己的假设；学到的东西保持公开。",
-        "phi-3-k": "自由社会",
-        "phi-3-v": "只有在一个自由、平等、民主的世界，一个没有专制独裁和压迫剥削的世界，一个人权得到充分尊重和保障的世界，每个公民才能充分发展与自我实现。",
         "h2-osc": "开源贡献",
         "osc-0": "<code>batteryhealthchargingctl</code> 辅助脚本的安全加固：在进入 <code>sed</code> 前校验 <code>CHECKINSTALLATION</code> 参数，并执行规范化的已校验工具路径，而非直接使用原始参数。",
         "osc-1": "GNOME 50 虚拟显示器后端下，仅移动指针不会产生新帧：<code>cursor-mode=embedded</code> 时 Mutter 不会因光标移动产生 damage，PipeWire 流会冻结，直到其他内容重绘。",
@@ -1097,6 +1022,8 @@
         "osc-5": "WebView 自动登录的凭据注入问题：密码中的反引号或 <code>${…}</code> 未转义就被插值，导致登录失败，并在复旦认证页上下文中带来脚本执行风险。",
         "osc-6": "自动安装脚本的 Shell 解析缺陷：工具注册表里未转义的 <code>\\n</code> 与行尾空格，使 Gobuster 的 <code>git clone</code> 因非法 URL 失败。",
         "h2-proj": "项目",
+        "proj-7-name": "诗歌情感研究",
+        "proj-7-hint": "对中国现代诗与外国诗中译 9474 首诗的情感分析，采用微调 RoBERTa 集成模型",
         "proj-1-name": "Qwen4 NF4 评测",
         "proj-1-hint": "在 Intel NPU 上对 onw 版 Qwen4-35B-A3B NF4 的独立评测",
         "proj-2-name": "我的相册",
@@ -1153,15 +1080,12 @@
 
       single('.profile-text .affil', 'affil');
       single('.sec-phi h2', 'h2-phi');
-      single('.creed-lead', 'creed-lead');
-      single('.creed-body', 'creed-body');
-      collect('.creed-points .cp-k', ['phi-1-k', 'phi-2-k', 'phi-3-k']);
-      collect('.creed-points .cp-v', ['phi-1-v', 'phi-2-v', 'phi-3-v']);
+      collect('.creed-lead', ['creed-motto', 'creed-lead']);
       single('.sec-osc h2', 'h2-osc');
       collect('.sec-osc .card .hint', ['osc-0', 'osc-1', 'osc-2', 'osc-3', 'osc-4', 'osc-5', 'osc-6']);
       single('.sec-proj h2', 'h2-proj');
-      collect('.sec-proj .card .name', ['proj-1-name', 'proj-2-name', 'proj-3-name', 'proj-4-name', 'proj-5-name', 'proj-6-name']);
-      collect('.sec-proj .card .hint', ['proj-1-hint', 'proj-2-hint', 'proj-3-hint', 'proj-4-hint', 'proj-5-hint', 'proj-6-hint']);
+      collect('.sec-proj .card .name', ['proj-7-name', 'proj-1-name', 'proj-2-name', 'proj-3-name', 'proj-4-name', 'proj-5-name', 'proj-6-name']);
+      collect('.sec-proj .card .hint', ['proj-7-hint', 'proj-1-hint', 'proj-2-hint', 'proj-3-hint', 'proj-4-hint', 'proj-5-hint', 'proj-6-hint']);
       single('.sec-edu h2', 'h2-edu');
       collect('.sec-edu .card .k', ['edu-1-k', 'edu-2-k']);
       collect('.sec-edu .card .v', ['edu-1-v', 'edu-2-v']);
@@ -1193,7 +1117,7 @@
           var text = isZh ? ZH[pair[1]] : EN[pair[1]];
           if (text !== undefined) pair[0].innerHTML = text;
         });
-        document.title = isZh ? 'Bruce G. — 物理与人工智能' : 'Bruce G.';
+        document.title = isZh ? 'Bruce 的主页' : "Bruce's Homepage";
         if (meta) meta.setAttribute('content', isZh
           ? 'Bruce G. — 复旦大学物理学系本科一年级，关注物理与人工智能。'
           : 'Bruce G. — undergraduate in physics and artificial intelligence at Fudan University.');
