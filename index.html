@@ -838,6 +838,12 @@
           <h2>Projects</h2>
           <ul class="cards">
             <li>
+              <a class="card" href="https://bruce-fudan.github.io/E2EE_Chat_WebUI_via_ntfy.sh/">
+                <span class="name">E2EE Chat on ntfy</span>
+                <span class="hint">End-to-end encrypted 1:1 chat web page over public ntfy relays — no account, no install</span>
+              </a>
+            </li>
+            <li>
               <a class="card" href="https://github.com/Bruce-Fudan/Research_on_Emotions_in_Poetry">
                 <span class="name">Research on Emotions in Poetry</span>
                 <span class="hint">Sentiment analysis of 9,474 Chinese modern and translated poems with a fine-tuned RoBERTa ensemble</span>
@@ -1022,6 +1028,8 @@
         "osc-5": "WebView 自动登录的凭据注入问题：密码中的反引号或 <code>${…}</code> 未转义就被插值，导致登录失败，并在复旦认证页上下文中带来脚本执行风险。",
         "osc-6": "自动安装脚本的 Shell 解析缺陷：工具注册表里未转义的 <code>\\n</code> 与行尾空格，使 Gobuster 的 <code>git clone</code> 因非法 URL 失败。",
         "h2-proj": "项目",
+        "proj-8-name": "基于 ntfy 的端到端加密聊天",
+        "proj-8-hint": "基于公共 ntfy 中继的端到端加密双人聊天网页，无需账号、无需安装",
         "proj-7-name": "诗歌情感研究",
         "proj-7-hint": "对中国现代诗与外国诗中译 9474 首诗的情感分析，采用微调 RoBERTa 集成模型",
         "proj-1-name": "Qwen4 NF4 评测",
@@ -1084,8 +1092,8 @@
       single('.sec-osc h2', 'h2-osc');
       collect('.sec-osc .card .hint', ['osc-0', 'osc-1', 'osc-2', 'osc-3', 'osc-4', 'osc-5', 'osc-6']);
       single('.sec-proj h2', 'h2-proj');
-      collect('.sec-proj .card .name', ['proj-7-name', 'proj-1-name', 'proj-2-name', 'proj-3-name', 'proj-4-name', 'proj-5-name', 'proj-6-name']);
-      collect('.sec-proj .card .hint', ['proj-7-hint', 'proj-1-hint', 'proj-2-hint', 'proj-3-hint', 'proj-4-hint', 'proj-5-hint', 'proj-6-hint']);
+      collect('.sec-proj .card .name', ['proj-8-name', 'proj-7-name', 'proj-1-name', 'proj-2-name', 'proj-3-name', 'proj-4-name', 'proj-5-name', 'proj-6-name']);
+      collect('.sec-proj .card .hint', ['proj-8-hint', 'proj-7-hint', 'proj-1-hint', 'proj-2-hint', 'proj-3-hint', 'proj-4-hint', 'proj-5-hint', 'proj-6-hint']);
       single('.sec-edu h2', 'h2-edu');
       collect('.sec-edu .card .k', ['edu-1-k', 'edu-2-k']);
       collect('.sec-edu .card .v', ['edu-1-v', 'edu-2-v']);
