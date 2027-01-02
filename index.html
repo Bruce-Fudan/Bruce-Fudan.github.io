@@ -614,7 +614,7 @@
                 <span class="idx" aria-hidden="true">01</span>
                 <span class="name">E2EE Chat on ntfy</span>
                 <span class="arrow" aria-hidden="true">↗</span>
-                <span class="desc">End-to-end encrypted 1:1 chat web page over public ntfy relays — no account, no
+                <span class="desc">Two people chat in the browser over public ntfy relays with no account or
                   install.</span>
               </a>
             </li>
@@ -624,8 +624,8 @@
                 <span class="idx" aria-hidden="true">02</span>
                 <span class="name">Research on Emotions in Poetry</span>
                 <span class="arrow" aria-hidden="true">↗</span>
-                <span class="desc">Sentiment analysis of 9,474 Chinese modern and translated poems with a fine-tuned
-                  RoBERTa ensemble.</span>
+                <span class="desc">A fine-tuned RoBERTa ensemble scores sentiment in 9,474 modern Chinese and
+                  translated poems.</span>
               </a>
             </li>
             <li>
@@ -634,7 +634,8 @@
                 <span class="idx" aria-hidden="true">03</span>
                 <span class="name">Qwen4 NF4 Benchmark</span>
                 <span class="arrow" aria-hidden="true">↗</span>
-                <span class="desc">Independent Intel NPU evaluation of Qwen4-35B-A3B NF4 on onw.</span>
+                <span class="desc">Measured the quality cost of NF4 quantization on Qwen4-35B-A3B over 19 Intel NPU
+                  runs: 93.96/100.</span>
               </a>
             </li>
             <li>
@@ -642,7 +643,7 @@
                 <span class="idx" aria-hidden="true">04</span>
                 <span class="name">My Gallery</span>
                 <span class="arrow" aria-hidden="true">↗</span>
-                <span class="desc">Selected photographs.</span>
+                <span class="desc">A few photographs taken and kept.</span>
               </a>
             </li>
             <li>
@@ -650,7 +651,7 @@
                 <span class="idx" aria-hidden="true">05</span>
                 <span class="name">Linear Algebra Notes</span>
                 <span class="arrow" aria-hidden="true">↗</span>
-                <span class="desc">Reorganized course notes focusing on geometric intuition.</span>
+                <span class="desc">Course notes rewritten to put geometric intuition first.</span>
               </a>
             </li>
             <li>
@@ -658,7 +659,8 @@
                 <span class="idx" aria-hidden="true">06</span>
                 <span class="name">AI Mail Assistant</span>
                 <span class="arrow" aria-hidden="true">↗</span>
-                <span class="desc">Local AI email auto-reply desktop app with keyword triggers and a local LLM.</span>
+                <span class="desc">A desktop email app that auto-replies to keyword-triggered mail with a local
+                  LLM.</span>
               </a>
             </li>
             <li>
@@ -666,7 +668,7 @@
                 <span class="idx" aria-hidden="true">07</span>
                 <span class="name">Encryption Tool</span>
                 <span class="arrow" aria-hidden="true">↗</span>
-                <span class="desc">Offline AES-256-GCM file &amp; text encryption.</span>
+                <span class="desc">A tool that encrypts files and text offline with AES-256-GCM.</span>
               </a>
             </li>
             <li>
@@ -690,9 +692,8 @@
                 <span class="idx" aria-hidden="true">01</span>
                 <span class="name">Battery-Health-Charging <span class="kind">· PR #221</span></span>
                 <span class="arrow" aria-hidden="true">↗</span>
-                <span class="desc">Security hardening for <code>batteryhealthchargingctl</code>: validate
-                  <code>CHECKINSTALLATION</code> arguments before <code>sed</code> and execute the canonical validated
-                  tool path.</span>
+                <span class="desc">Hardened <code>batteryhealthchargingctl</code> with <code>CHECKINSTALLATION</code>
+                  validation before <code>sed</code>.</span>
               </a>
             </li>
             <li>
@@ -700,8 +701,8 @@
                 <span class="idx" aria-hidden="true">02</span>
                 <span class="name">Tandem <span class="kind">· Issue #29</span></span>
                 <span class="arrow" aria-hidden="true">↗</span>
-                <span class="desc">GNOME 50 virtual-monitor backend: with <code>cursor-mode=embedded</code>, Mutter emits
-                  no damage for pointer-only motion, so the PipeWire stream freezes until other content redraws.</span>
+                <span class="desc">Found why pointer-only motion freezes the PipeWire stream on GNOME 50's virtual
+                  monitor under <code>cursor-mode=embedded</code>.</span>
               </a>
             </li>
             <li>
@@ -710,9 +711,8 @@
                 <span class="idx" aria-hidden="true">03</span>
                 <span class="name">LM Studio <span class="kind">· Issue #2720</span></span>
                 <span class="arrow" aria-hidden="true">↗</span>
-                <span class="desc">Linux CPU backend defaults to passive OpenMP waiting, making MoE inference ~20%
-                  slower on hybrid CPUs. <code>GGML_OPENMP=OFF</code> or <code>OMP_WAIT_POLICY=ACTIVE</code> restores
-                  Windows-level throughput.</span>
+                <span class="desc">Passive OpenMP waiting puts Linux MoE inference ~20% behind Windows;
+                  <code>GGML_OPENMP=OFF</code> or <code>OMP_WAIT_POLICY=ACTIVE</code> closes the gap.</span>
               </a>
             </li>
             <li>
@@ -721,9 +721,8 @@
                 <span class="idx" aria-hidden="true">04</span>
                 <span class="name">LM Studio <span class="kind">· Issue #2563</span></span>
                 <span class="arrow" aria-hidden="true">↗</span>
-                <span class="desc">LM Link reports "Online" but 0 devices connect: <code>lmlink-connector</code> starts
-                  without initializing <code>tsnet</code> (no sockets, no state files), though network dependencies are
-                  reachable.</span>
+                <span class="desc">Traced LM Link's empty device list to <code>lmlink-connector</code> never
+                  initializing <code>tsnet</code>.</span>
               </a>
             </li>
             <li>
@@ -732,9 +731,8 @@
                 <span class="idx" aria-hidden="true">05</span>
                 <span class="name">ibus-libpinyin <span class="kind">· Issue #577</span></span>
                 <span class="arrow" aria-hidden="true">↗</span>
-                <span class="desc">After s2idle resume on Intel Panther Lake (<code>xe</code>), KMS page flips fail with
-                  <code>EINVAL</code>; committed IME text and the hidden candidate window render only on the next
-                  successful redraw.</span>
+                <span class="desc">Found <code>xe</code> failing KMS page flips with <code>EINVAL</code> after s2idle
+                  resume — the screen stays stale until the next successful redraw.</span>
               </a>
             </li>
             <li>
@@ -742,9 +740,8 @@
                 <span class="idx" aria-hidden="true">06</span>
                 <span class="name">DanXi <span class="kind">· Issue #716</span></span>
                 <span class="arrow" aria-hidden="true">↗</span>
-                <span class="desc">Credential injection in WebView auto-login: unescaped backticks or
-                  <code>${…}</code> in passwords broke login and risked script execution in the Fudan auth page
-                  context.</span>
+                <span class="desc">Reported credential injection in DanXi's WebView auto-login via unescaped
+                  passwords.</span>
               </a>
             </li>
             <li>
@@ -753,8 +750,8 @@
                 <span class="idx" aria-hidden="true">07</span>
                 <span class="name">KALI_IOS_ANON <span class="kind">· Issue #1</span></span>
                 <span class="arrow" aria-hidden="true">↗</span>
-                <span class="desc">Shell parsing bug in the auto-install script: unescaped <code>\n</code> and trailing
-                  spaces in the tool registry made <code>git clone</code> fail for Gobuster with an illegal URL.</span>
+                <span class="desc">Traced Gobuster's failed git clone to trailing spaces in an auto-install script's
+                  tool registry.</span>
               </a>
             </li>
           </ul>
