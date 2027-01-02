@@ -7,110 +7,24 @@
   <title>Bruce's Homepage</title>
   <meta name="description"
     content="Bruce G. — undergraduate in physics and artificial intelligence at Fudan University.">
+  <meta name="theme-color" content="#000000">
   <link rel="icon" type="image/png" href="1.png">
   <style>
     :root {
-      --bg: #f6f6f7;
-      --card: #ffffff;
-      --text: #1c1c1e;
-      --muted: #8a8a8e;
-      --border: rgba(0, 0, 0, .07);
-      --radius: 16px;
-
-      /* 仅名称与理念标题使用的书卷衬线 */
-      --font-serif: "Cambria", "Caladea", ui-serif, "Iowan Old Style", "Palatino Linotype", Palatino,
-        "Book Antiqua", Georgia, "Times New Roman",
-        "Songti SC", "STSong", "SimSun", "Noto Serif CJK SC", "Source Han Serif SC", "Noto Serif SC",
-        "AR PL UMing CN", serif;
-      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB",
-        "Microsoft YaHei", Roboto, Helvetica, Arial, sans-serif;
-      --font-mono: ui-monospace, "SF Mono", "SFMono-Regular", "Cascadia Mono", "Segoe UI Mono",
-        Menlo, Consolas, "Liberation Mono", "DejaVu Sans Mono", monospace;
-
-      /* --- 浅色模式主题色 --- */
-      --c-edu: #16a34a;
-      /* 绿 */
-      --c-osc: #0ea5e9;
-      /* 青 */
-      --c-proj: #3b82f6;
-      /* 蓝 */
-      --c-skills: #dc2626;
-      /* 红 */
-      --c-course: #ca8a04;
-      /* 黄/暗金 */
-      --c-honors: #db2777;
-      /* 粉 */
-      --c-act: #ea580c;
-      /* 橘 */
-      --c-int: #9333ea;
-      /* 紫 */
-      --c-phi: #0d9488;
-      /* 青绿 */
-
-      /* --- 浅色模式极淡渐变背景 --- */
-      --grad-edu: linear-gradient(180deg, rgba(22, 163, 74, 0.06) 0%, var(--card) 60%);
-      --grad-osc: linear-gradient(180deg, rgba(14, 165, 233, 0.06) 0%, var(--card) 60%);
-      --grad-proj: linear-gradient(180deg, rgba(59, 130, 246, 0.06) 0%, var(--card) 60%);
-      --grad-skills: linear-gradient(180deg, rgba(220, 38, 38, 0.06) 0%, var(--card) 60%);
-      --grad-course: linear-gradient(180deg, rgba(202, 138, 4, 0.06) 0%, var(--card) 60%);
-      --grad-honors: linear-gradient(180deg, rgba(219, 39, 119, 0.06) 0%, var(--card) 60%);
-      --grad-act: linear-gradient(180deg, rgba(234, 88, 12, 0.06) 0%, var(--card) 60%);
-      --grad-int: linear-gradient(180deg, rgba(147, 51, 234, 0.06) 0%, var(--card) 60%);
-      --grad-phi: linear-gradient(180deg, rgba(13, 148, 136, 0.07) 0%, var(--card) 60%);
-
-      /* --- 浅色模式 code 标签背景 --- */
-      --bg-code-edu: rgba(22, 163, 74, 0.1);
-      --bg-code-osc: rgba(14, 165, 233, 0.1);
-      --bg-code-proj: rgba(59, 130, 246, 0.1);
-      --bg-code-skills: rgba(220, 38, 38, 0.1);
-      --bg-code-course: rgba(202, 138, 4, 0.1);
-      --bg-code-honors: rgba(219, 39, 119, 0.1);
-      --bg-code-act: rgba(234, 88, 12, 0.1);
-      --bg-code-int: rgba(147, 51, 234, 0.1);
-      --bg-code-phi: rgba(13, 148, 136, 0.1);
-    }
-
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #0f0f11;
-        --card: #1a1a1d;
-        --text: #f2f2f4;
-        --muted: #8e8e93;
-        --border: rgba(255, 255, 255, .08);
-
-        /* --- 深色模式主题色（提亮+降饱和） --- */
-        --c-edu: #4ade80;
-        --c-osc: #22d3ee;
-        --c-proj: #60a5fa;
-        --c-skills: #f87171;
-        --c-course: #facc15;
-        --c-honors: #f472b6;
-        --c-act: #fb923c;
-        --c-int: #c084fc;
-        --c-phi: #2dd4bf;
-
-        /* --- 深色模式极淡渐变背景 --- */
-        --grad-edu: linear-gradient(180deg, rgba(74, 222, 128, 0.08) 0%, var(--card) 60%);
-        --grad-osc: linear-gradient(180deg, rgba(34, 211, 238, 0.08) 0%, var(--card) 60%);
-        --grad-proj: linear-gradient(180deg, rgba(96, 165, 250, 0.08) 0%, var(--card) 60%);
-        --grad-skills: linear-gradient(180deg, rgba(248, 113, 113, 0.08) 0%, var(--card) 60%);
-        --grad-course: linear-gradient(180deg, rgba(250, 204, 21, 0.08) 0%, var(--card) 60%);
-        --grad-honors: linear-gradient(180deg, rgba(244, 114, 182, 0.08) 0%, var(--card) 60%);
-        --grad-act: linear-gradient(180deg, rgba(251, 146, 60, 0.08) 0%, var(--card) 60%);
-        --grad-int: linear-gradient(180deg, rgba(192, 132, 252, 0.08) 0%, var(--card) 60%);
-        --grad-phi: linear-gradient(180deg, rgba(45, 212, 191, 0.09) 0%, var(--card) 60%);
-
-        /* --- 深色模式 code 标签背景 --- */
-        --bg-code-edu: rgba(74, 222, 128, 0.15);
-        --bg-code-osc: rgba(34, 211, 238, 0.15);
-        --bg-code-proj: rgba(96, 165, 250, 0.15);
-        --bg-code-skills: rgba(248, 113, 113, 0.15);
-        --bg-code-course: rgba(250, 204, 21, 0.15);
-        --bg-code-honors: rgba(244, 114, 182, 0.15);
-        --bg-code-act: rgba(251, 146, 60, 0.15);
-        --bg-code-int: rgba(192, 132, 252, 0.15);
-        --bg-code-phi: rgba(45, 212, 191, 0.15);
-      }
+      color-scheme: dark;
+      --bg: #000000;
+      --fg: #f2f2f2;
+      --strong: #ffffff;
+      --body: #d4d4d4;
+      --muted: #a3a3a3;
+      --dim: #7d7d7d;
+      --faint: #6f6f6f;
+      --line: #222222;
+      --line-soft: #161616;
+      --code-bg: #111111;
+      --code-border: #1f1f1f;
+      --font-mono: ui-monospace, "SF Mono", "SFMono-Regular", "JetBrains Mono", "Cascadia Mono",
+        "Cascadia Code", Menlo, Consolas, "DejaVu Sans Mono", "Liberation Mono", "Ubuntu Mono", monospace;
     }
 
     * {
@@ -119,608 +33,546 @@
 
     html {
       -webkit-text-size-adjust: 100%;
-      color-scheme: light dark;
+      background: var(--bg);
     }
 
     body {
       margin: 0;
+      min-height: 100vh;
       background: var(--bg);
-      color: var(--text);
-      font-family: var(--font-sans);
-      font-size: 16px;
-      line-height: 1.7;
+      color: var(--fg);
+      font-family: var(--font-mono);
+      font-size: 14px;
+      line-height: 1.6;
+      font-variant-ligatures: none;
+      font-feature-settings: "liga" 0, "calt" 0;
       -webkit-font-smoothing: antialiased;
       -moz-osx-font-smoothing: grayscale;
     }
 
-    /* 英文版试用等宽（名称与理念标题仍为衬线） */
-    html[lang="en"] body {
-      font-family: var(--font-mono);
+    ::selection {
+      background: var(--fg);
+      color: var(--bg);
+    }
+
+    a {
+      color: inherit;
+    }
+
+    a:focus-visible {
+      outline: 1px solid var(--strong);
+      outline-offset: 3px;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
     }
 
     .wrap {
-      position: relative;
-      max-width: 1280px;
-      margin: 0 auto;
-      padding: 64px 32px 88px;
-    }
-
-    /* ================= 页头 ================= */
-    .profile {
       display: flex;
-      align-items: center;
-      gap: 26px;
-      margin-bottom: 44px;
-    }
-
-    .avatar {
-      flex: 0 0 92px;
-      width: 92px;
-      height: 92px;
-      border-radius: 50%;
-      overflow: hidden;
-      background: rgba(128, 128, 128, .12);
-      border: 1px solid var(--border);
-    }
-
-    .avatar img {
-      display: block;
+      flex-direction: column;
       width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
-
-    .profile-text h1 {
-      margin: 0 0 4px;
-      font-family: var(--font-serif);
-      font-size: clamp(24px, 2.8vw, 30px);
-      font-weight: 700;
-      letter-spacing: -.02em;
-      line-height: 1.25;
-    }
-
-    .profile-text .affil {
-      margin: 0 0 4px;
-      font-size: 15px;
-      color: var(--muted);
-    }
-
-    .profile-text .email {
-      margin: 0;
-      font-size: 15px;
-    }
-
-    .profile-text .email a {
-      color: var(--muted);
-      text-decoration: none;
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 1px;
-    }
-
-    .profile-text .email a:hover {
-      color: var(--text);
-      border-bottom-color: var(--muted);
-    }
-
-
-    /* ================= 语言开关 ================= */
-    .lang-switch {
-      position: absolute;
-      top: 20px;
-      right: 32px;
-      display: inline-flex;
-      align-items: center;
-      gap: 2px;
-      padding: 3px;
-      border: 1px solid var(--border);
-      border-radius: 999px;
-      background: var(--card);
-    }
-
-    .lang-btn {
-      appearance: none;
-      border: 0;
-      background: none;
-      padding: 5px 11px;
-      border-radius: 999px;
-      font: inherit;
-      font-size: 12px;
-      font-weight: 600;
-      letter-spacing: .04em;
-      line-height: 1.2;
-      color: var(--muted);
-      cursor: pointer;
-      transition: color .2s ease, background .2s ease;
-    }
-
-    .lang-btn:hover {
-      color: var(--text);
-    }
-
-    .lang-btn.active {
-      background: var(--bg);
-      color: var(--text);
-    }
-
-    .lang-btn:focus-visible {
-      outline: 2px solid var(--c-phi);
-      outline-offset: 2px;
-    }
-
-    /* ================= 中文排版微调 ================= */
-    html[lang="zh-CN"] h2 {
-      letter-spacing: .14em;
-    }
-
-    html[lang="zh-CN"] .creed-lead {
-      line-height: 1.35;
-      letter-spacing: .01em;
-      text-wrap: wrap;
-    }
-
-    html[lang="zh-CN"] .card .v,
-    html[lang="zh-CN"] .card-list .v {
-      line-height: 1.7;
-    }
-
-    /* ================= 多栏骨架 ================= */
-    /* 移动端：单列 */
-    .cols {
-      display: flex;
-      flex-direction: column;
-      gap: 38px;
-    }
-
-    .col {
-      display: contents;
-    }
-
-    /* 桌面端：主栏 + 侧栏 */
-    @media (min-width: 641px) and (max-width: 1199px) {
-      .wrap {
-        max-width: 900px;
-      }
-    }
-
-    @media (min-width: 1200px) {
-      .cols {
-        display: grid;
-        grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
-        gap: 44px;
-        align-items: start;
-      }
-
-      .col {
-        display: flex;
-        flex-direction: column;
-        gap: 38px;
-        min-width: 0;
-      }
-    }
-
-    /* ================= 区块通用 ================= */
-    section {
-      margin: 0;
-    }
-
-    h2 {
-      margin: 0 0 14px;
-      font-size: 12px;
-      font-weight: 600;
-      letter-spacing: .08em;
-      text-transform: uppercase;
-      color: var(--muted);
-      transition: color .3s ease;
-    }
-
-    /* ================= 网格独立卡片 ================= */
-    .cards {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 10px;
-      margin: 0;
-      padding: 0;
-      list-style: none;
-    }
-
-    .cards>li {
-      display: flex;
-      flex-direction: column;
-    }
-
-    .card {
-      display: flex;
-      flex-direction: column;
-      flex: 1;
-      padding: 14px 18px;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-top-width: 2px;
-      border-radius: var(--radius);
-    }
-
-    .card .k {
-      display: block;
-      font-size: 12.5px;
-      color: var(--muted);
-      letter-spacing: .01em;
-      margin-bottom: 2px;
-    }
-
-    .card .v {
-      display: block;
-      font-size: 15px;
-      line-height: 1.55;
-    }
-
-    a.card {
-      text-decoration: none;
-      color: inherit;
-      transition: border-color .2s ease, box-shadow .2s ease;
-    }
-
-    a.card:hover {
-      box-shadow: 0 4px 12px rgba(0, 0, 0, .04);
-    }
-
-    a.card .name {
-      display: block;
-      font-size: 15.5px;
-      font-weight: 600;
-      letter-spacing: -.01em;
-      margin-bottom: 3px;
-    }
-
-    a.card .hint {
-      display: block;
-      font-size: 13.5px;
-      color: var(--muted);
-      line-height: 1.5;
-    }
-
-    /* ================= 大卡片列表组 ================= */
-    .card-list {
-      list-style: none;
-      margin: 0;
-      padding: 0;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-top-width: 2px;
-      border-radius: var(--radius);
-      overflow: hidden;
-    }
-
-    .card-list>li {
-      display: flex;
-      align-items: baseline;
-      padding: 14px 18px;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .card-list>li:last-child {
-      border-bottom: none;
-    }
-
-    .card-list .k {
-      flex: 0 0 122px;
-      font-size: 12.5px;
-      color: var(--muted);
-      letter-spacing: .01em;
-    }
-
-    .card-list .v {
-      flex: 1;
-      font-size: 15px;
-      line-height: 1.55;
-    }
-
-    @media (max-width: 480px) {
-      .card-list>li {
-        display: block;
-      }
-
-      .card-list .k {
-        display: block;
-        flex: none;
-        margin-bottom: 2px;
-      }
-    }
-
-    /* --- code 标签通用基础 --- */
-    code {
-      font-size: .92em;
-      padding: 1px 5px;
-      border-radius: 4px;
-      background: rgba(128, 128, 128, .1);
-    }
-
-    /* ================= 各版块色彩 ================= */
-
-    /* 0. Philosophy (青绿) */
-    .sec-phi h2 {
-      color: var(--c-phi);
-    }
-
-    .sec-phi .creed {
-      border-top-color: var(--c-phi);
-      background: var(--grad-phi);
-    }
-
-    .sec-phi .card,
-    .sec-phi .card-list {
-      border-top-color: var(--c-phi);
-      background: var(--grad-phi);
-    }
-
-    .sec-phi a.card:hover {
-      border-color: var(--c-phi);
-    }
-
-    .sec-phi code {
-      background: var(--bg-code-phi);
-      color: var(--c-phi);
-    }
-
-    /* 1. Education (蓝) */
-    .sec-edu h2 {
-      color: var(--c-edu);
-    }
-
-    .sec-edu .card,
-    .sec-edu .card-list {
-      border-top-color: var(--c-edu);
-      background: var(--grad-edu);
-    }
-
-    .sec-edu a.card:hover {
-      border-color: var(--c-edu);
-    }
-
-    .sec-edu code {
-      background: var(--bg-code-edu);
-      color: var(--c-edu);
-    }
-
-    /* 2. Open Source Contributions (青) */
-    .sec-osc h2 {
-      color: var(--c-osc);
-    }
-
-    .sec-osc .card,
-    .sec-osc .card-list {
-      border-top-color: var(--c-osc);
-      background: var(--grad-osc);
-    }
-
-    .sec-osc a.card:hover {
-      border-color: var(--c-osc);
-    }
-
-    .sec-osc code {
-      background: var(--bg-code-osc);
-      color: var(--c-osc);
-    }
-
-    /* 3. Projects (绿) */
-    .sec-proj h2 {
-      color: var(--c-proj);
-    }
-
-    .sec-proj .card,
-    .sec-proj .card-list {
-      border-top-color: var(--c-proj);
-      background: var(--grad-proj);
-    }
-
-    .sec-proj a.card:hover {
-      border-color: var(--c-proj);
-    }
-
-    .sec-proj code {
-      background: var(--bg-code-proj);
-      color: var(--c-proj);
-    }
-
-    /* 4. Skills (黄) */
-    .sec-skills h2 {
-      color: var(--c-skills);
-    }
-
-    .sec-skills .card,
-    .sec-skills .card-list {
-      border-top-color: var(--c-skills);
-      background: var(--grad-skills);
-    }
-
-    .sec-skills a.card:hover {
-      border-color: var(--c-skills);
-    }
-
-    .sec-skills code {
-      background: var(--bg-code-skills);
-      color: var(--c-skills);
-    }
-
-    /* 5. Coursework (橘) */
-    .sec-course h2 {
-      color: var(--c-course);
-    }
-
-    .sec-course .card,
-    .sec-course .card-list {
-      border-top-color: var(--c-course);
-      background: var(--grad-course);
-    }
-
-    .sec-course a.card:hover {
-      border-color: var(--c-course);
-    }
-
-    .sec-course code {
-      background: var(--bg-code-course);
-      color: var(--c-course);
-    }
-
-    /* 6. Honors (红) */
-    .sec-honors h2 {
-      color: var(--c-honors);
-    }
-
-    .sec-honors .card,
-    .sec-honors .card-list {
-      border-top-color: var(--c-honors);
-      background: var(--grad-honors);
-    }
-
-    .sec-honors a.card:hover {
-      border-color: var(--c-honors);
-    }
-
-    .sec-honors code {
-      background: var(--bg-code-honors);
-      color: var(--c-honors);
-    }
-
-    /* 7. Activities (粉) */
-    .sec-act h2 {
-      color: var(--c-act);
-    }
-
-    .sec-act .card,
-    .sec-act .card-list {
-      border-top-color: var(--c-act);
-      background: var(--grad-act);
-    }
-
-    .sec-act a.card:hover {
-      border-color: var(--c-act);
-    }
-
-    .sec-act code {
-      background: var(--bg-code-act);
-      color: var(--c-act);
-    }
-
-    /* 8. Interests (紫) */
-    .sec-int h2 {
-      color: var(--c-int);
-    }
-
-    .sec-int .card,
-    .sec-int .card-list {
-      border-top-color: var(--c-int);
-      background: var(--grad-int);
-    }
-
-    .sec-int a.card:hover {
-      border-color: var(--c-int);
-    }
-
-    .sec-int code {
-      background: var(--bg-code-int);
-      color: var(--c-int);
-    }
-
-    /* ================= Philosophy 区块 ================= */
-    .creed {
-      padding: 28px 30px;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-top-width: 2px;
-      border-radius: var(--radius);
-    }
-
-    .creed-main {
-      margin: 0;
-    }
-
-    .nw {
+      max-width: 1480px;
+      min-height: 100vh;
+      margin: 0 auto;
+      padding: 42px clamp(22px, 3.6vw, 56px) 26px;
+    }
+
+    /* ================= Header ================= */
+    .hero {
+      margin-bottom: 34px;
+      padding-bottom: 26px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .command {
+      margin: 0 0 8px;
+      color: var(--fg);
+      font-size: 13px;
+      line-height: 1.4;
       white-space: nowrap;
     }
 
-    .creed-lead {
-      margin: 0 0 10px;
-      font-family: var(--font-serif);
-      font-size: clamp(24px, 2.5vw, 31px);
+    .prompt-user {
+      color: var(--fg);
+      font-weight: 600;
+    }
+
+    .prompt-punct {
+      color: var(--dim);
+    }
+
+    .prompt-path {
+      color: #bdbdbd;
+    }
+
+    .prompt-cmd {
+      color: var(--strong);
+    }
+
+    .cursor {
+      display: inline-block;
+      width: .6em;
+      height: 1.08em;
+      margin-left: .22em;
+      vertical-align: -.18em;
+      background: var(--strong);
+      animation: blink 1.05s steps(1, end) infinite;
+    }
+
+    @keyframes blink {
+
+      0%,
+      49% {
+        opacity: 1;
+      }
+
+      50%,
+      100% {
+        opacity: 0;
+      }
+    }
+
+    h1 {
+      margin: 0;
+      color: var(--strong);
+      font-size: clamp(30px, 3.1vw, 42px);
       font-weight: 700;
-      line-height: 1.2;
-      letter-spacing: -.02em;
-      color: var(--c-phi);
-      text-wrap: balance;
+      line-height: 1.12;
+      letter-spacing: -.035em;
     }
 
-    .creed-lead:last-child {
-      margin-bottom: 0;
-    }
-
-    /* ================= 页脚 ================= */
-    footer {
-      margin-top: 64px;
-      padding-top: 24px;
-      border-top: 1px solid var(--border);
-      font-size: 13px;
+    .bio {
+      margin: 10px 0 0;
       color: var(--muted);
+      font-size: 13.5px;
+      line-height: 1.65;
+    }
+
+    .contact {
       display: flex;
       flex-wrap: wrap;
+      align-items: baseline;
+      gap: 6px 22px;
+      margin: 13px 0 0;
+      font-size: 13px;
+      line-height: 1.5;
+    }
+
+    .contact a {
+      color: var(--fg);
+      text-decoration: underline;
+      text-decoration-color: var(--faint);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 4px;
+      transition: color .15s ease, text-decoration-color .15s ease;
+    }
+
+    .contact a:hover {
+      color: var(--strong);
+      text-decoration-color: var(--strong);
+    }
+
+    .contact .ext {
+      display: inline-block;
+      margin-left: 3px;
+      color: var(--dim);
+      text-decoration: none;
+      transition: color .15s ease, transform .15s ease;
+    }
+
+    .contact a:hover .ext {
+      color: var(--strong);
+      transform: translate(1px, -1px);
+    }
+
+    .creed {
+      margin: 18px 0 0;
+      color: #c8c8c8;
+      font-size: 13px;
+      line-height: 1.6;
+    }
+
+    .creed .mark {
+      margin-right: .25em;
+      color: var(--dim);
+    }
+
+    /* ================= Two-column layout ================= */
+    .cols {
+      flex: 1 0 auto;
+      display: grid;
+      grid-template-columns: minmax(0, 1.08fr) minmax(0, .92fr);
+      align-items: stretch;
+    }
+
+    .col {
+      min-width: 0;
+    }
+
+    .col-main {
+      padding-right: clamp(28px, 3.2vw, 52px);
+    }
+
+    .col-side {
+      padding-left: clamp(28px, 3.2vw, 52px);
+      border-left: 1px solid var(--line);
+    }
+
+    .col-main section + section {
+      margin-top: 34px;
+    }
+
+    .col-side section + section {
+      margin-top: 26px;
+    }
+
+    /* ================= Section headings ================= */
+    h2 {
+      margin: 0 0 8px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--line);
+      color: var(--fg);
+      font-size: 13px;
+      font-weight: 600;
+      line-height: 1.45;
+      letter-spacing: 0;
+    }
+
+    h2 .path {
+      color: #8a8a8a;
+      font-weight: 500;
+    }
+
+    h2 .punct {
+      color: #606060;
+      font-weight: 500;
+    }
+
+    h2 .cmd {
+      color: var(--strong);
+    }
+
+    /* ================= Projects & Open Source ================= */
+    .entries {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .entries > li + li {
+      border-top: 1px solid var(--line-soft);
+    }
+
+    .entry {
+      display: grid;
+      grid-template-columns: 2.7em minmax(0, 1fr) auto;
+      align-items: baseline;
+      padding: 9px 0 10px;
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .entry .idx {
+      grid-column: 1;
+      grid-row: 1;
+      color: var(--dim);
+      font-size: 11.5px;
+      line-height: 1.9;
+      font-variant-numeric: tabular-nums;
+      user-select: none;
+    }
+
+    .entry .name {
+      grid-column: 2;
+      grid-row: 1;
+      color: var(--fg);
+      font-size: 14.5px;
+      font-weight: 600;
+      line-height: 1.45;
+      letter-spacing: -.01em;
+      overflow-wrap: break-word;
+      transition: color .15s ease;
+    }
+
+    .entry .kind {
+      color: var(--dim);
+      font-weight: 500;
+      white-space: nowrap;
+    }
+
+    .entry .arrow {
+      grid-column: 3;
+      grid-row: 1;
+      margin-left: 16px;
+      color: var(--dim);
+      font-size: 13px;
+      line-height: 1.6;
+      transition: color .15s ease, transform .15s ease;
+    }
+
+    .entry .desc {
+      grid-column: 2 / 4;
+      grid-row: 2;
+      margin-top: 3px;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.58;
+      text-wrap: pretty;
+      transition: color .15s ease;
+    }
+
+    .entry:hover .name,
+    .entry:focus-visible .name {
+      color: var(--strong);
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 4px;
+      text-decoration-color: #7d7d7d;
+    }
+
+    .entry:hover .arrow,
+    .entry:focus-visible .arrow {
+      color: var(--strong);
+      transform: translate(2px, -2px);
+    }
+
+    .entry:hover .desc {
+      color: #bdbdbd;
+    }
+
+    .entry:focus-visible {
+      outline-offset: 4px;
+    }
+
+    code {
+      padding: 1px 4px;
+      border: 1px solid var(--code-border);
+      border-radius: 2px;
+      background: var(--code-bg);
+      color: #e6e6e6;
+      font-family: inherit;
+      font-size: .93em;
+      white-space: nowrap;
+    }
+
+    /* ================= Background lists ================= */
+    .kv,
+    .stack,
+    .plain {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .kv {
+      display: grid;
+      gap: 8px;
+    }
+
+    .kv li {
+      display: grid;
+      grid-template-columns: 10.6ch minmax(0, 1fr);
+      column-gap: 14px;
+      align-items: baseline;
+    }
+
+    .kv .k {
+      color: var(--dim);
+      font-size: 11.5px;
+      line-height: 1.8;
+      letter-spacing: .01em;
+      white-space: nowrap;
+    }
+
+    .kv .v {
+      color: var(--body);
+      font-size: 13.5px;
+      line-height: 1.65;
+      text-wrap: pretty;
+    }
+
+    .stack {
+      display: grid;
+      gap: 12px;
+    }
+
+    .stack li {
+      display: grid;
+      gap: 2px;
+    }
+
+    .stack .k {
+      color: var(--dim);
+      font-size: 11.5px;
+      line-height: 1.6;
+      letter-spacing: .02em;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .stack .v {
+      color: var(--body);
+      font-size: 13px;
+      line-height: 1.6;
+      text-wrap: pretty;
+    }
+
+    .plain {
+      display: grid;
+      gap: 7px;
+    }
+
+    .plain li {
+      position: relative;
+      padding-left: 1.3em;
+      color: var(--body);
+      font-size: 13px;
+      line-height: 1.6;
+      text-wrap: pretty;
+    }
+
+    .plain li::before {
+      content: "-";
+      position: absolute;
+      left: .1em;
+      color: var(--dim);
+    }
+
+    .plain .role {
+      color: var(--fg);
+    }
+
+    .plain .org {
+      color: var(--muted);
+    }
+
+    /* ================= Footer ================= */
+    footer {
+      display: flex;
+      flex: none;
+      flex-wrap: wrap;
       justify-content: space-between;
+      align-items: baseline;
       gap: 6px 24px;
+      margin-top: 36px;
+      padding-top: 16px;
+      border-top: 1px solid var(--line);
+      color: #8a8a8a;
+      font-size: 11.5px;
+      line-height: 1.6;
     }
 
     footer p {
       margin: 0;
     }
 
-    footer a {
-      color: var(--muted);
-      text-decoration: underline;
-      text-underline-offset: 2px;
+    /* ================= Responsive ================= */
+    @media (max-width: 900px) {
+      .cols {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .col-main {
+        padding-right: 0;
+      }
+
+      .col-side {
+        margin-top: 34px;
+        padding-top: 34px;
+        padding-left: 0;
+        border-top: 1px solid var(--line);
+        border-left: 0;
+      }
     }
 
-    footer a:hover {
-      color: var(--text);
-    }
-
-    /* ================= 移动端微调 ================= */
-    @media (max-width: 640px) {
+    @media (max-width: 600px) {
       .wrap {
-        padding: 40px 20px 64px;
+        padding: 30px 20px 22px;
       }
 
-      .lang-switch {
-        top: 8px;
-        right: 20px;
+      .hero {
+        margin-bottom: 28px;
+        padding-bottom: 22px;
       }
 
-      br.wide-break {
-        display: none;
+      .bio {
+        font-size: 13px;
       }
 
-      .profile {
-        gap: 18px;
-        margin-bottom: 36px;
-      }
-
-      .avatar {
-        flex-basis: 76px;
-        width: 76px;
-        height: 76px;
-      }
-
-      .profile-text h1 {
-        font-size: 23px;
-      }
-
-      .profile-text .affil,
-      .profile-text .email {
-        font-size: 14px;
+      .contact {
+        gap: 6px 16px;
+        font-size: 12.5px;
       }
 
       .creed {
-        padding: 22px 20px;
+        margin-top: 16px;
+        font-size: 12.5px;
+      }
+
+      .entry {
+        grid-template-columns: 2.3em minmax(0, 1fr) auto;
+        padding: 9px 0 10px;
+      }
+
+      .entry .name {
+        font-size: 14px;
+      }
+
+      .entry .arrow {
+        margin-left: 10px;
+      }
+
+      .entry .desc {
+        font-size: 12.5px;
+      }
+
+      .col-main section + section {
+        margin-top: 30px;
+      }
+
+      .col-side {
+        margin-top: 30px;
+        padding-top: 30px;
+      }
+
+      .kv li {
+        column-gap: 10px;
+      }
+
+      .kv .v {
+        font-size: 13px;
+      }
+
+      .stack .v,
+      .plain li {
+        font-size: 12.5px;
       }
 
       footer {
-        margin-top: 48px;
+        margin-top: 30px;
+        font-size: 11px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .cursor {
+        animation: none;
+      }
+
+      .entry .arrow,
+      .entry .name,
+      .entry .desc,
+      .contact a,
+      .contact .ext {
+        transition: none;
       }
     }
   </style>
@@ -729,160 +581,180 @@
 <body>
   <div class="wrap">
 
-    <div class="lang-switch" role="group" aria-label="Language / 语言">
-      <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">ENG</button>
-      <button type="button" class="lang-btn" data-lang="zh" aria-pressed="false">中文</button>
-    </div>
+    <header class="hero">
+      <p class="command"><span class="prompt-user">bruce@fudan</span><span class="prompt-punct">:</span><span
+          class="prompt-path">~</span><span class="prompt-punct">$</span> <span class="prompt-cmd">whoami</span><span
+          class="cursor" aria-hidden="true"></span></p>
 
-    <header class="profile">
-      <div class="avatar">
-        <img src="1.png" alt="Avatar" decoding="async">
-      </div>
-      <div class="profile-text">
-        <h1>Bruce G.</h1>
-        <p class="affil">First-year undergraduate, Department of Physics, Fudan University</p>
-        <p class="email">
-          <a href="mailto:bruce-fudan@outlook.com">bruce-fudan@outlook.com</a>
-        </p>
-      </div>
+      <h1>Bruce G.</h1>
+      <p class="bio">First-year undergraduate, Department of Physics, Fudan University.</p>
+
+      <nav class="contact" aria-label="Contact">
+        <a href="mailto:bruce-fudan@outlook.com">bruce-fudan@outlook.com</a>
+        <a href="https://github.com/Bruce-Fudan" target="_blank" rel="noopener">github.com/Bruce-Fudan<span class="ext"
+            aria-hidden="true">↗</span></a>
+      </nav>
+
+      <p class="creed"><span class="mark" aria-hidden="true">&gt;</span>Do no harm. Free software, free thought, a free
+        society.</p>
     </header>
 
     <main class="cols">
 
-      <!-- 主栏 -->
+      <!-- Left column: projects and open source -->
       <div class="col col-main">
 
-        <!-- Philosophy -->
-        <section class="sec-phi">
-          <h2>Philosophy</h2>
-          <div class="creed">
-            <div class="creed-main">
-              <p class="creed-lead">Do no harm.</p>
-              <p class="creed-lead"><span class="nw">Free software</span>, <span class="nw">free thought</span>, <span
-                  class="nw">a free society</span>.</p>
-            </div>
-          </div>
-        </section>
-
-        <!-- Open Source Contributions -->
-        <section class="sec-osc">
-          <h2>Open Source Contributions</h2>
-          <ul class="cards">
-
+        <section aria-labelledby="projects-title">
+          <h2 id="projects-title"><span class="sr-only">Projects</span><span aria-hidden="true"><span
+                class="path">~/projects</span><span class="punct"> $ </span><span class="cmd">ls</span></span></h2>
+          <ul class="entries">
             <li>
-              <a class="card" href="https://github.com/maniacx/Battery-Health-Charging/pull/221" target="_blank"
+              <a class="entry" href="https://bruce-fudan.github.io/E2EE_Chat_WebUI_via_ntfy.sh/" target="_blank"
                 rel="noopener">
-                <span class="name">Battery-Health-Charging · PR #221</span>
-                <span class="hint">Security hardening for the <code>batteryhealthchargingctl</code> helper: validate
-                  <code>CHECKINSTALLATION</code> arguments before <code>sed</code>, then execute the canonical validated
-                  tool path instead of the raw argument.</span>
+                <span class="idx" aria-hidden="true">01</span>
+                <span class="name">E2EE Chat on ntfy</span>
+                <span class="arrow" aria-hidden="true">↗</span>
+                <span class="desc">End-to-end encrypted 1:1 chat web page over public ntfy relays — no account, no
+                  install.</span>
               </a>
             </li>
             <li>
-              <a class="card" href="https://github.com/saharshbaiju/tandem/issues/29" target="_blank" rel="noopener">
-                <span class="name">Tandem · Issue #29</span>
-                <span class="hint">On the GNOME 50 virtual-monitor backend, pointer-only motion produces no frames: with
-                  <code>cursor-mode=embedded</code> Mutter emits no damage for cursor moves, so the PipeWire stream
-                  stays frozen until other content redraws.</span>
-              </a>
-            </li>
-            <li>
-              <a class="card" href="https://github.com/lmstudio-ai/lmstudio-bug-tracker/issues/2720" target="_blank"
+              <a class="entry" href="https://github.com/Bruce-Fudan/Research_on_Emotions_in_Poetry" target="_blank"
                 rel="noopener">
-                <span class="name">LM Studio · Issue #2720</span>
-                <span class="hint">Linux CPU backend defaults to OpenMP passive wait policy, making MoE inference ~20%
-                  slower on hybrid CPUs; proposed <code>GGML_OPENMP=OFF</code> or <code>OMP_WAIT_POLICY=ACTIVE</code>,
-                  restoring throughput to the Windows level.</span>
+                <span class="idx" aria-hidden="true">02</span>
+                <span class="name">Research on Emotions in Poetry</span>
+                <span class="arrow" aria-hidden="true">↗</span>
+                <span class="desc">Sentiment analysis of 9,474 Chinese modern and translated poems with a fine-tuned
+                  RoBERTa ensemble.</span>
               </a>
             </li>
             <li>
-              <a class="card" href="https://github.com/lmstudio-ai/lmstudio-bug-tracker/issues/2563" target="_blank"
-                rel="noopener">
-                <span class="name">LM Studio · Issue #2563</span>
-                <span class="hint">LM Link shows "Online" but 0 connected devices; <code>lmlink-connector</code> starts
-                  but never initializes <code>tsnet</code> (zero sockets, no state files), despite reachable network
-                  dependencies.</span>
+              <a class="entry" href="https://github.com/Bruce-Fudan/Qwen4_Benchmark_on_Intel_NPU_with_onw_app"
+                target="_blank" rel="noopener">
+                <span class="idx" aria-hidden="true">03</span>
+                <span class="name">Qwen4 NF4 Benchmark</span>
+                <span class="arrow" aria-hidden="true">↗</span>
+                <span class="desc">Independent Intel NPU evaluation of Qwen4-35B-A3B NF4 on onw.</span>
               </a>
             </li>
             <li>
-              <a class="card" href="https://github.com/libpinyin/ibus-libpinyin/issues/577" target="_blank"
-                rel="noopener">
-                <span class="name">ibus-libpinyin · Issue #577</span>
-                <span class="hint">After s2idle resume on Intel Panther Lake with the <code>xe</code> driver, KMS page
-                  flips fail with <code>EINVAL</code>; committed IME text and the hidden candidate window only render on
-                  the next successful redraw.</span>
+              <a class="entry" href="https://bruce-fudan.github.io/gallery/" target="_blank" rel="noopener">
+                <span class="idx" aria-hidden="true">04</span>
+                <span class="name">My Gallery</span>
+                <span class="arrow" aria-hidden="true">↗</span>
+                <span class="desc">Selected photographs.</span>
               </a>
             </li>
             <li>
-              <a class="card" href="https://github.com/DanXi-Dev/DanXi/issues/716" target="_blank" rel="noopener">
-                <span class="name">DanXi · Issue #716</span>
-                <span class="hint">Credential injection in WebView auto-login: unescaped interpolation of passwords
-                  containing backticks or <code>${…}</code> broke login and risked script execution in the Fudan auth
-                  page context.</span>
+              <a class="entry" href="https://github.com/Bruce-Fudan/linear-algebra" target="_blank" rel="noopener">
+                <span class="idx" aria-hidden="true">05</span>
+                <span class="name">Linear Algebra Notes</span>
+                <span class="arrow" aria-hidden="true">↗</span>
+                <span class="desc">Reorganized course notes focusing on geometric intuition.</span>
               </a>
             </li>
             <li>
-              <a class="card" href="https://github.com/SannyGrooves/KALI_IOS_ANON/issues/1" target="_blank"
-                rel="noopener">
-                <span class="name">KALI_IOS_ANON · Issue #1</span>
-                <span class="hint">Shell parsing bug in auto-install script: unescaped <code>\n</code> and trailing
-                  spaces in the tool registry caused <code>git clone</code> to fail for Gobuster with an illegal
-                  URL.</span>
+              <a class="entry" href="https://github.com/Bruce-Fudan/AI-Mail-Assistant" target="_blank" rel="noopener">
+                <span class="idx" aria-hidden="true">06</span>
+                <span class="name">AI Mail Assistant</span>
+                <span class="arrow" aria-hidden="true">↗</span>
+                <span class="desc">Local AI email auto-reply desktop app with keyword triggers and a local LLM.</span>
+              </a>
+            </li>
+            <li>
+              <a class="entry" href="https://github.com/Bruce-Fudan/encryption_tool" target="_blank" rel="noopener">
+                <span class="idx" aria-hidden="true">07</span>
+                <span class="name">Encryption Tool</span>
+                <span class="arrow" aria-hidden="true">↗</span>
+                <span class="desc">Offline AES-256-GCM file &amp; text encryption.</span>
+              </a>
+            </li>
+            <li>
+              <a class="entry" href="https://bruce-fudan.github.io/bobing/" target="_blank" rel="noopener">
+                <span class="idx" aria-hidden="true">08</span>
+                <span class="name">Bobing</span>
+                <span class="arrow" aria-hidden="true">↗</span>
+                <span class="desc">A traditional Mid-Autumn dice game.</span>
               </a>
             </li>
           </ul>
         </section>
 
-        <!-- Projects -->
-        <section class="sec-proj">
-          <h2>Projects</h2>
-          <ul class="cards">
+        <section aria-labelledby="oss-title">
+          <h2 id="oss-title"><span class="sr-only">Open Source Contributions</span><span aria-hidden="true"><span
+                class="path">~/open-source</span><span class="punct"> $ </span><span class="cmd">ls</span></span></h2>
+          <ul class="entries">
             <li>
-              <a class="card" href="https://bruce-fudan.github.io/E2EE_Chat_WebUI_via_ntfy.sh/">
-                <span class="name">E2EE Chat on ntfy</span>
-                <span class="hint">End-to-end encrypted 1:1 chat web page over public ntfy relays — no account, no install</span>
+              <a class="entry" href="https://github.com/maniacx/Battery-Health-Charging/pull/221" target="_blank"
+                rel="noopener">
+                <span class="idx" aria-hidden="true">01</span>
+                <span class="name">Battery-Health-Charging <span class="kind">· PR #221</span></span>
+                <span class="arrow" aria-hidden="true">↗</span>
+                <span class="desc">Security hardening for <code>batteryhealthchargingctl</code>: validate
+                  <code>CHECKINSTALLATION</code> arguments before <code>sed</code> and execute the canonical validated
+                  tool path.</span>
               </a>
             </li>
             <li>
-              <a class="card" href="https://github.com/Bruce-Fudan/Research_on_Emotions_in_Poetry">
-                <span class="name">Research on Emotions in Poetry</span>
-                <span class="hint">Sentiment analysis of 9,474 Chinese modern and translated poems with a fine-tuned RoBERTa ensemble</span>
+              <a class="entry" href="https://github.com/saharshbaiju/tandem/issues/29" target="_blank" rel="noopener">
+                <span class="idx" aria-hidden="true">02</span>
+                <span class="name">Tandem <span class="kind">· Issue #29</span></span>
+                <span class="arrow" aria-hidden="true">↗</span>
+                <span class="desc">GNOME 50 virtual-monitor backend: with <code>cursor-mode=embedded</code>, Mutter emits
+                  no damage for pointer-only motion, so the PipeWire stream freezes until other content redraws.</span>
               </a>
             </li>
             <li>
-              <a class="card" href="https://github.com/Bruce-Fudan/Qwen4_Benchmark_on_Intel_NPU_with_onw_app">
-                <span class="name">Qwen4 NF4 Benchmark</span>
-                <span class="hint">Independent Intel NPU evaluation of Qwen4-35B-A3B NF4 on onw</span>
+              <a class="entry" href="https://github.com/lmstudio-ai/lmstudio-bug-tracker/issues/2720" target="_blank"
+                rel="noopener">
+                <span class="idx" aria-hidden="true">03</span>
+                <span class="name">LM Studio <span class="kind">· Issue #2720</span></span>
+                <span class="arrow" aria-hidden="true">↗</span>
+                <span class="desc">Linux CPU backend defaults to passive OpenMP waiting, making MoE inference ~20%
+                  slower on hybrid CPUs. <code>GGML_OPENMP=OFF</code> or <code>OMP_WAIT_POLICY=ACTIVE</code> restores
+                  Windows-level throughput.</span>
               </a>
             </li>
             <li>
-              <a class="card" href="https://bruce-fudan.github.io/gallery/">
-                <span class="name">My Gallery</span>
-                <span class="hint">Selected photographs</span>
+              <a class="entry" href="https://github.com/lmstudio-ai/lmstudio-bug-tracker/issues/2563" target="_blank"
+                rel="noopener">
+                <span class="idx" aria-hidden="true">04</span>
+                <span class="name">LM Studio <span class="kind">· Issue #2563</span></span>
+                <span class="arrow" aria-hidden="true">↗</span>
+                <span class="desc">LM Link reports "Online" but 0 devices connect: <code>lmlink-connector</code> starts
+                  without initializing <code>tsnet</code> (no sockets, no state files), though network dependencies are
+                  reachable.</span>
               </a>
             </li>
             <li>
-              <a class="card" href="https://github.com/Bruce-Fudan/linear-algebra">
-                <span class="name">Linear Algebra Notes</span>
-                <span class="hint">Reorganized course notes focusing on geometric intuition</span>
+              <a class="entry" href="https://github.com/libpinyin/ibus-libpinyin/issues/577" target="_blank"
+                rel="noopener">
+                <span class="idx" aria-hidden="true">05</span>
+                <span class="name">ibus-libpinyin <span class="kind">· Issue #577</span></span>
+                <span class="arrow" aria-hidden="true">↗</span>
+                <span class="desc">After s2idle resume on Intel Panther Lake (<code>xe</code>), KMS page flips fail with
+                  <code>EINVAL</code>; committed IME text and the hidden candidate window render only on the next
+                  successful redraw.</span>
               </a>
             </li>
             <li>
-              <a class="card" href="https://github.com/Bruce-Fudan/AI-Mail-Assistant">
-                <span class="name">AI Mail Assistant</span>
-                <span class="hint">Local AI email auto-reply desktop app with keyword triggers and local LLM</span>
+              <a class="entry" href="https://github.com/DanXi-Dev/DanXi/issues/716" target="_blank" rel="noopener">
+                <span class="idx" aria-hidden="true">06</span>
+                <span class="name">DanXi <span class="kind">· Issue #716</span></span>
+                <span class="arrow" aria-hidden="true">↗</span>
+                <span class="desc">Credential injection in WebView auto-login: unescaped backticks or
+                  <code>${…}</code> in passwords broke login and risked script execution in the Fudan auth page
+                  context.</span>
               </a>
             </li>
             <li>
-              <a class="card" href="https://github.com/Bruce-Fudan/encryption_tool">
-                <span class="name">Encryption Tool</span>
-                <span class="hint">Offline AES-256-GCM file &amp; text encryption</span>
-              </a>
-            </li>
-            <li>
-              <a class="card" href="https://bruce-fudan.github.io/bobing/">
-                <span class="name">Bobing</span>
-                <span class="hint">A traditional Mid-Autumn dice game</span>
+              <a class="entry" href="https://github.com/SannyGrooves/KALI_IOS_ANON/issues/1" target="_blank"
+                rel="noopener">
+                <span class="idx" aria-hidden="true">07</span>
+                <span class="name">KALI_IOS_ANON <span class="kind">· Issue #1</span></span>
+                <span class="arrow" aria-hidden="true">↗</span>
+                <span class="desc">Shell parsing bug in the auto-install script: unescaped <code>\n</code> and trailing
+                  spaces in the tool registry made <code>git clone</code> fail for Gobuster with an illegal URL.</span>
               </a>
             </li>
           </ul>
@@ -890,70 +762,52 @@
 
       </div>
 
-      <!-- 侧栏 -->
+      <!-- Right column: background -->
       <div class="col col-side">
 
-        <!-- Education -->
-        <section class="sec-edu">
-          <h2>Education</h2>
-          <ul class="cards">
-            <li class="card">
+        <section aria-labelledby="education-title">
+          <h2 id="education-title"><span class="sr-only">Education</span><span aria-hidden="true"><span
+                class="path">~/education</span><span class="punct"> $ </span><span class="cmd">ls</span></span></h2>
+          <ul class="kv">
+            <li>
               <span class="k">2026–2030</span>
               <span class="v">Dual B.S. in Physics and Artificial Intelligence</span>
             </li>
-            <li class="card">
+            <li>
               <span class="k">Planned</span>
               <span class="v">Ph.D. in Physics</span>
             </li>
           </ul>
         </section>
 
-        <!-- Coursework -->
-        <section class="sec-course">
-          <h2>Coursework</h2>
-          <ul class="card-list">
+        <section aria-labelledby="coursework-title">
+          <h2 id="coursework-title"><span class="sr-only">Coursework</span><span aria-hidden="true"><span
+                class="path">~/coursework</span><span class="punct"> $ </span><span class="cmd">ls</span></span></h2>
+          <ul class="stack">
             <li>
               <span class="k">2026.09–2027.03</span>
-              <span class="v">Mechanics, Linear Algebra, Calculus, College English, <br class="wide-break">Introduction
-                to Artificial Intelligence, Computer Applications</span>
+              <span class="v">Mechanics, Linear Algebra, Calculus, College English, Introduction to Artificial
+                Intelligence, Computer Applications</span>
             </li>
             <li>
               <span class="k">2027.03–2027.09</span>
               <span class="v">Calculus, Probability Theory and Mathematical Statistics, Electromagnetism, Thermal
-                Physics, <br class="wide-break">Introduction to Frontiers of Physics, College English</span>
+                Physics, Introduction to Frontiers of Physics, College English</span>
             </li>
           </ul>
         </section>
 
-        <!-- Activities -->
-        <section class="sec-act">
-          <h2>Activities</h2>
-          <ul class="card-list">
-            <li>
-              <span class="v">Visual Photography Team Member, Integrated Media Center, Fudan University Students'
-                Union</span>
-            </li>
-            <li>
-              <span class="v">Humanist Photography Group Member, Fudan University Photography Association</span>
-            </li>
-            <li>
-              <span class="v">Sports Department Member, Physics Department Student Union, Fudan University</span>
-            </li>
-          </ul>
-        </section>
-
-        <!-- Skills -->
-        <section class="sec-skills">
-          <h2>Skills</h2>
-          <ul class="card-list">
+        <section aria-labelledby="skills-title">
+          <h2 id="skills-title"><span class="sr-only">Skills</span><span aria-hidden="true"><span
+                class="path">~/skills</span><span class="punct"> $ </span><span class="cmd">ls</span></span></h2>
+          <ul class="kv">
             <li>
               <span class="k">Programming</span>
-              <span class="v">C (comfortable with syntax)<br>Python (learning)</span>
+              <span class="v">C (comfortable with syntax), Python (learning)</span>
             </li>
             <li>
               <span class="k">AI</span>
-              <span class="v">Local LLM deployment with GPU/NPU acceleration<br>OpenCode as primary agent
-                environment</span>
+              <span class="v">Local LLM deployment with GPU/NPU acceleration; OpenCode as primary agent environment</span>
             </li>
             <li>
               <span class="k">Systems</span>
@@ -961,28 +815,37 @@
             </li>
             <li>
               <span class="k">Languages</span>
-              <span class="v">Chinese (native)<br>English (conversational, NCEE 140+/150)</span>
+              <span class="v">Chinese (native), English (conversational, NCEE 140+/150)</span>
             </li>
           </ul>
         </section>
 
-        <!-- Honors -->
-        <section class="sec-honors">
-          <h2>Honors</h2>
-          <ul class="card-list">
-            <li>
-              <span class="v">Second Prize, Chinese Physics Olympiad (Provincial Division)</span>
-            </li>
-            <li>
-              <span class="v">Mass Level 2 Runner (Half Marathon), Chinese Athletics Association</span>
-            </li>
+        <section aria-labelledby="honors-title">
+          <h2 id="honors-title"><span class="sr-only">Honors</span><span aria-hidden="true"><span
+                class="path">~/honors</span><span class="punct"> $ </span><span class="cmd">ls</span></span></h2>
+          <ul class="plain">
+            <li>Second Prize, Chinese Physics Olympiad (Provincial Division)</li>
+            <li>Mass Level 2 Runner (Half Marathon), Chinese Athletics Association</li>
           </ul>
         </section>
 
-        <!-- Interests -->
-        <section class="sec-int">
-          <h2>Interests</h2>
-          <ul class="card-list">
+        <section aria-labelledby="activities-title">
+          <h2 id="activities-title"><span class="sr-only">Activities</span><span aria-hidden="true"><span
+                class="path">~/activities</span><span class="punct"> $ </span><span class="cmd">ls</span></span></h2>
+          <ul class="plain">
+            <li><span class="role">Visual Photography Team Member</span> <span class="org">— Integrated Media Center,
+                Fudan University Students' Union</span></li>
+            <li><span class="role">Humanist Photography Group Member</span> <span class="org">— Fudan University
+                Photography Association</span></li>
+            <li><span class="role">Sports Department Member</span> <span class="org">— Physics Department Student Union,
+                Fudan University</span></li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="interests-title">
+          <h2 id="interests-title"><span class="sr-only">Interests</span><span aria-hidden="true"><span
+                class="path">~/interests</span><span class="punct"> $ </span><span class="cmd">ls</span></span></h2>
+          <ul class="kv">
             <li>
               <span class="k">Hobbies</span>
               <span class="v">marathon running, cycling, and photography</span>
@@ -997,154 +860,21 @@
             </li>
           </ul>
         </section>
+
       </div>
 
     </main>
 
     <footer>
       <p>© <span id="year"></span> Bruce. <span class="footer-rights">All rights reserved.</span></p>
-      <p class="footer-analytics">This site uses Cloudflare Web Analytics to log anonymous visitor info for basic analytics.</p>
+      <p class="footer-analytics">This site uses Cloudflare Web Analytics to log anonymous visitor info for basic
+        analytics.</p>
     </footer>
 
   </div>
 
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
-
-  <script>
-    (function () {
-      var ZH = {
-        "affil": "复旦大学物理学系 · 本科一年级",
-        "h2-phi": "理念",
-        "creed-motto": "不作恶。",
-        "creed-lead": "<span class=\"nw\">自由软件</span>、<span class=\"nw\">自由思想</span>、<span class=\"nw\">自由社会</span>。",
-        "h2-osc": "开源贡献",
-        "osc-0": "<code>batteryhealthchargingctl</code> 辅助脚本的安全加固：在进入 <code>sed</code> 前校验 <code>CHECKINSTALLATION</code> 参数，并执行规范化的已校验工具路径，而非直接使用原始参数。",
-        "osc-1": "GNOME 50 虚拟显示器后端下，仅移动指针不会产生新帧：<code>cursor-mode=embedded</code> 时 Mutter 不会因光标移动产生 damage，PipeWire 流会冻结，直到其他内容重绘。",
-        "osc-2": "Linux CPU 后端默认采用 OpenMP 被动等待策略，使混合 CPU 上的 MoE 推理约慢 20%；提出使用 <code>GGML_OPENMP=OFF</code> 或 <code>OMP_WAIT_POLICY=ACTIVE</code>，吞吐可恢复到 Windows 水平。",
-        "osc-3": "LM Link 显示“在线”，但连接设备数为 0；<code>lmlink-connector</code> 启动后始终无法初始化 <code>tsnet</code>（没有 socket、没有状态文件），而网络依赖实际可达。",
-        "osc-4": "在 Intel Panther Lake 与 <code>xe</code> 驱动上，从 s2idle 唤醒后 KMS page flip 会以 <code>EINVAL</code> 失败；已提交的输入法文本与隐藏候选窗，要等下一次成功重绘才会显示。",
-        "osc-5": "WebView 自动登录的凭据注入问题：密码中的反引号或 <code>${…}</code> 未转义就被插值，导致登录失败，并在复旦认证页上下文中带来脚本执行风险。",
-        "osc-6": "自动安装脚本的 Shell 解析缺陷：工具注册表里未转义的 <code>\\n</code> 与行尾空格，使 Gobuster 的 <code>git clone</code> 因非法 URL 失败。",
-        "h2-proj": "项目",
-        "proj-8-name": "基于 ntfy 的端到端加密聊天",
-        "proj-8-hint": "基于公共 ntfy 中继的端到端加密双人聊天网页，无需账号、无需安装",
-        "proj-7-name": "诗歌情感研究",
-        "proj-7-hint": "对中国现代诗与外国诗中译 9474 首诗的情感分析，采用微调 RoBERTa 集成模型",
-        "proj-1-name": "Qwen4 NF4 评测",
-        "proj-1-hint": "在 Intel NPU 上对 onw 版 Qwen4-35B-A3B NF4 的独立评测",
-        "proj-2-name": "我的相册",
-        "proj-2-hint": "精选摄影作品",
-        "proj-3-name": "线性代数笔记",
-        "proj-3-hint": "以几何直观为重点重新整理的课程笔记",
-        "proj-4-name": "AI 邮件助手",
-        "proj-4-hint": "本地 AI 邮件自动回复桌面应用，支持关键词触发与本地大模型",
-        "proj-5-name": "加密工具",
-        "proj-5-hint": "离线 AES-256-GCM 文件与文本加密",
-        "proj-6-name": "博饼",
-        "proj-6-hint": "传统的中秋博饼游戏",
-        "h2-edu": "教育",
-        "edu-1-k": "2026–2030",
-        "edu-2-k": "规划中",
-        "edu-1-v": "物理学与人工智能双学士学位",
-        "edu-2-v": "物理学博士学位",
-        "h2-course": "课程",
-        "course-v": "力学、线性代数、微积分、大学英语、<br class='wide-break'>人工智能导论、计算机应用",
-        "course-2-v": "微积分、概率论与数理统计、电磁学、热学、<br class='wide-break'>物理前沿导论、大学英语",
-        "h2-act": "活动",
-        "act-1-v": "复旦大学学生会融媒体中心·视觉摄影组",
-        "act-2-v": "复旦大学摄影协会·人文摄影组",
-        "act-3-v": "复旦大学物理学系学生会·体育部",
-        "h2-skills": "技能",
-        "skill-1-k": "编程",
-        "skill-1-v": "C（语法熟练）<br>Python（学习中）",
-        "skill-2-k": "人工智能",
-        "skill-2-v": "本地大模型部署，GPU/NPU 加速<br>以 OpenCode 作为主要 Agent 环境",
-        "skill-3-k": "系统",
-        "skill-3-v": "Linux 作为主力操作系统",
-        "skill-4-k": "语言",
-        "skill-4-v": "中文（母语）<br>英语（可交流，高考 140+/150）",
-        "h2-honors": "荣誉",
-        "honor-1-v": "全国中学生物理竞赛 二等奖（省级赛区）",
-        "honor-2-v": "中国田径协会 马拉松大众二级选手",
-        "h2-int": "兴趣",
-        "int-1-k": "爱好",
-        "int-1-v": "马拉松、骑行、摄影",
-        "int-2-k": "阅读",
-        "int-2-v": "科幻、诗歌、哲学",
-        "int-3-k": "研究",
-        "int-3-v": "天体物理、凝聚态物理、粒子物理",
-        "footer-rights": "保留所有权利。",
-        "footer-analytics": "本站使用 Cloudflare Web Analytics 记录匿名访客信息，用于基础统计。"
-      };
-
-      var nodes = [];
-      function collect(selector, keys) {
-        var found = document.querySelectorAll(selector);
-        for (var i = 0; i < found.length && i < keys.length; i++) nodes.push([found[i], keys[i]]);
-      }
-      function single(selector, key) { collect(selector, [key]); }
-
-      single('.profile-text .affil', 'affil');
-      single('.sec-phi h2', 'h2-phi');
-      collect('.creed-lead', ['creed-motto', 'creed-lead']);
-      single('.sec-osc h2', 'h2-osc');
-      collect('.sec-osc .card .hint', ['osc-0', 'osc-1', 'osc-2', 'osc-3', 'osc-4', 'osc-5', 'osc-6']);
-      single('.sec-proj h2', 'h2-proj');
-      collect('.sec-proj .card .name', ['proj-8-name', 'proj-7-name', 'proj-1-name', 'proj-2-name', 'proj-3-name', 'proj-4-name', 'proj-5-name', 'proj-6-name']);
-      collect('.sec-proj .card .hint', ['proj-8-hint', 'proj-7-hint', 'proj-1-hint', 'proj-2-hint', 'proj-3-hint', 'proj-4-hint', 'proj-5-hint', 'proj-6-hint']);
-      single('.sec-edu h2', 'h2-edu');
-      collect('.sec-edu .card .k', ['edu-1-k', 'edu-2-k']);
-      collect('.sec-edu .card .v', ['edu-1-v', 'edu-2-v']);
-      single('.sec-course h2', 'h2-course');
-      collect('.sec-course .card-list .v', ['course-v', 'course-2-v']);
-      single('.sec-act h2', 'h2-act');
-      collect('.sec-act .card-list li .v', ['act-1-v', 'act-2-v', 'act-3-v']);
-      single('.sec-skills h2', 'h2-skills');
-      collect('.sec-skills .card-list li .k', ['skill-1-k', 'skill-2-k', 'skill-3-k', 'skill-4-k']);
-      collect('.sec-skills .card-list li .v', ['skill-1-v', 'skill-2-v', 'skill-3-v', 'skill-4-v']);
-      single('.sec-honors h2', 'h2-honors');
-      collect('.sec-honors .card-list li .v', ['honor-1-v', 'honor-2-v']);
-      single('.sec-int h2', 'h2-int');
-      collect('.sec-int .card-list li .k', ['int-1-k', 'int-2-k', 'int-3-k']);
-      collect('.sec-int .card-list li .v', ['int-1-v', 'int-2-v', 'int-3-v']);
-      single('.footer-rights', 'footer-rights');
-      single('.footer-analytics', 'footer-analytics');
-
-      var EN = {};
-      nodes.forEach(function (pair) { EN[pair[1]] = pair[0].innerHTML; });
-
-      var buttons = Array.prototype.slice.call(document.querySelectorAll('.lang-btn'));
-      var meta = document.querySelector('meta[name="description"]');
-
-      function applyLang(lang) {
-        var isZh = lang === 'zh';
-        document.documentElement.lang = isZh ? 'zh-CN' : 'en';
-        nodes.forEach(function (pair) {
-          var text = isZh ? ZH[pair[1]] : EN[pair[1]];
-          if (text !== undefined) pair[0].innerHTML = text;
-        });
-        document.title = isZh ? 'Bruce 的主页' : "Bruce's Homepage";
-        if (meta) meta.setAttribute('content', isZh
-          ? 'Bruce G. — 复旦大学物理学系本科一年级，关注物理与人工智能。'
-          : 'Bruce G. — undergraduate in physics and artificial intelligence at Fudan University.');
-        buttons.forEach(function (btn) {
-          var active = btn.getAttribute('data-lang') === lang;
-          btn.classList.toggle('active', active);
-          btn.setAttribute('aria-pressed', active ? 'true' : 'false');
-        });
-        try { localStorage.setItem('lang', lang); } catch (err) { }
-      }
-
-      buttons.forEach(function (btn) {
-        btn.addEventListener('click', function () { applyLang(btn.getAttribute('data-lang')); });
-      });
-
-      var saved = 'en';
-      try { saved = localStorage.getItem('lang') || 'en'; } catch (err) { }
-      if (saved === 'zh') applyLang('zh');
-    })();
   </script>
 
   <!-- Cloudflare Web Analytics -->
